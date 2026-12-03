@@ -11,9 +11,7 @@ I work across data analysis, machine learning, and LLM-powered apps.
 
 ### 🚀 Featured Projects
 - [**UMBC Campus AI Assistant**](https://github.com/krishnamraju-d/umbc-campus-ai-assistant) – AI assistant for UMBC campus info
-- [**RetrieverPath AI**](https://github.com/krishnamraju-d/RetrieverPath-AI) – AI-powered project for UMBC students
-- [**Medical Image Classification**](https://github.com/krishnamraju-d/Medical-Image-Classification) – deep learning model for classifying medical images
-- [**House Price Prediction**](https://github.com/krishnamraju-d/house-prediction) – ML regression model for predicting house prices
+- [**ResumeMatch AI**](https://github.com/krishnamraju-d/REPO_NAME) – Streamlit app that tailors resumes to job descriptions using LLMs (Ollama / Gemini)
 
 ### 📫 Connect
 [LinkedIn](YOUR_LINKEDIN_URL) · your.email@example.com
