@@ -1,6 +1,7 @@
 # Hi, I'm V J Krishnam Raju Danthuluri (Vishnu) 👋
 
-M.S. Data Science student at **UMBC** (expected May 2027) and former **Data Analyst at Novus Platform** (2+ years).
+M.S. Data Science student at **UMBC** (expected May 2027).
+Previously a **Developer Analyst at PwC** (Hyderabad) and a **Data Analyst at Novus Platform**.
 I work across data analysis, machine learning, and LLM-powered apps.
 
 ### 🔧 Skills
